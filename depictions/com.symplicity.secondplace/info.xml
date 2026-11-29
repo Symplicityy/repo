@@ -1,0 +1,37 @@
+<package>
+	<id>com.symplicity.secondplace</id>
+	<name>FindMe</name>
+	<version>1.0.0</version>
+	<compatibility>
+		<firmware>
+			<miniOS>17.0</miniOS>
+		</firmware>
+	</compatibility>
+	<dependencies>
+		<package>mobilesubstrate</package>
+		<package>preferenceloader</package>
+	</dependencies>
+	<shortDescription>Add seconds to the Lock Screen clock</shortDescription>
+	<descriptionlist>
+		<description>Disclaimer: This is a "vibe coded" tweak. I am personally not a fan of using AI to program for you but my knowledge on tweak development is limited (I mainly program in Java) and I don't have time to learn while I'm in college. I am STRONGLY against charging money for AI-generated tweaks/projects which is why this tweak will always be free and open source.</description>
+		<description>Tested on an iPhone 15 Pro Max on iOS 17.0 and iPhone SE (2020) on iOs 26.0.1</description>
+		<description>Smaller seconds does not currently work on iOS 26</description>
+	</descriptionlist>
+	<screenshots>
+		<screenshot>
+			<description></description>
+			<image>regular.png</image>
+		</screenshot>
+		<screenshot>
+			<description></description>
+			<image>small.png</image>
+		</screenshot>
+		<screenshot>
+			<description></description>
+			<image>settings.png</image>
+		</screenshot>		
+	</screenshots>
+	<changelog>
+		<change>Inital release</change>
+	</changelog>
+</package>
