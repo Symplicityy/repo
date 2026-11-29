@@ -14,7 +14,7 @@ for command_name in apt-ftparchive xz; do
   fi
 done
 
-name="${REPOSITORY_NAME:-$(basename "$repository_root")}"
+name="Symplicity's Repo"
 owner="${REPOSITORY_OWNER:-$name}"
 work_dir="$(mktemp -d "$repository_root/.repo-build.XXXXXX")"
 trap 'rm -rf -- "${work_dir:?}"' EXIT
