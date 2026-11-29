@@ -1,55 +1,46 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Symplicityy/repo</title>
-<style>
-:root { color-scheme: light; --ink: #1f232b; --page: #f2f2f7; }
-* { box-sizing: border-box; }
-html, body { height: 100%; }
-body {
-  margin: 0; padding: 24px; background: var(--page); color: var(--ink);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
-  font: 17px/22px ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-}
-.card {
-  position: relative; width: min(400px, 100%); padding: 65px 32px 36px;
-  background: #fff; border-radius: 24px; text-align: center;
-}
-.card::before {
-  content: ""; position: absolute; top: 20px; left: 50%; width: 60px; height: 11px;
-  margin-left: -30px; border-radius: 5.5px; background: var(--page);
-}
-.card img.icon { display: block; width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 15px; }
-.card p { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.card .title { font-weight: 700; margin-bottom: 3px; }
-.card .dim { opacity: 0.5; }
-.card img.qr { display: block; width: 248px; max-width: 100%; margin: 18px auto 30px; }
-a.open { color: #007aff; text-decoration: underline; }
-</style>
+  <title>Symplicity's Repo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+  <link rel="stylesheet" href="depictions/style.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
 </head>
 <body>
-<main class="card">
-<img class="icon" src="CydiaIcon.png" alt="">
-<p class="title" id="title"></p>
-<p class="dim" id="address"></p>
-<img class="qr" id="qr" src="qr.svg" alt="">
-<p class="dim">Scan with Camera to add in Irisin</p>
-<p class="dim" id="owner"></p>
-</main>
-<a class="open" id="open">Open in Irisin…</a>
-<script>
-const repository = "Symplicityy/repo";
-const source = new URL(".", location.href).href;
-const [owner, name] = repository.split("/");
-document.getElementById("title").textContent = name || repository;
-document.getElementById("address").textContent = source.replace(/^https?:[/][/]/, "").replace(/[/]+$/, "");
-document.getElementById("owner").textContent = "@" + owner;
-document.getElementById("open").href = "irisin://repository/add?url=" + encodeURIComponent(source);
-for (const image of document.querySelectorAll("img")) {
-  image.addEventListener("error", () => { image.style.display = "none"; });
-}
-</script>
+
+<div class="container">
+	<h1><img src="CydiaIcon.png"> Symplicity‘s Repo</h1>
+</div>
+
+<div class="container">
+	<div class="card">
+		<div class="card-body">
+			<p><span class="text-primary"><b>Welcome</span></b> to my repository.</p>
+			<a class="btn btn-sm btn-primary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://symplicityy.github.io/repo">Add to Cydia</a>
+      <a class="btn btn-sm btn-primary" href="sileo://source/https://symplicityy.github.io/repo/">Add to Sileo</a>
+      <a class="btn btn-sm btn-primary" href="zbra://sources/add/https://symplicityy.github.io/repo">Add to Zebra</a>
+		</div>
+	</div>
+</div>
+<p></p>
+<div class="container">
+  <h3 id="wells" class="page-header">Featured Packages</h3>
+</div>
+
+<div class="container">
+	<div class="card">
+		<div class="card-header">
+			iWasLookingAtThat
+		</div>
+		<div class="card-body">
+		  <p class="card-text">Block scrolling to the top on a status-bar tap.</p>
+		  <a class="btn btn-xs btn-primary" href="depictions/?p=com.symplicity.iwaslookingatthat">More info</a>
+		</div>
+	</div>
+
+</div>
+
 </body>
 </html>
