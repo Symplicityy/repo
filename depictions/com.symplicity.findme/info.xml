@@ -14,6 +14,7 @@
 	<shortDescription>Find app icons on the Home Scrfeen from Spotlight</shortDescription>
 	<descriptionlist>
 		<description>Disclaimer: This is a "vibe coded" tweak. I am personally not a fan of using AI to program for you but my knowledge on tweak development is limited (I mainly program in Java) and I don't have time to learn while I'm in college. I am STRONGLY against charging money for AI-generated tweaks/projects which is why this tweak will always be free and open source.</description>
+		<description>This is essentially just an updated version of iGotBlind that works on newer versions of iOS and shows you if you have the icon on your Home Screen in multiple different locations.</description>
 		<description>Tested on an iPhone 15 Pro Max on iOS 17.0</description>
 		<description>Not yet working on iOS 26. Support may be added later. iOS 18 is untested.</description>
 	</descriptionlist>
