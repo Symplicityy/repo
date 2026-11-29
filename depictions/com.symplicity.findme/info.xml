@@ -1,0 +1,37 @@
+<package>
+	<id>com.symplicity.findme</id>
+	<name>FindMe</name>
+	<version>1.0.0-1</version>
+	<compatibility>
+		<firmware>
+			<miniOS>15.0</miniOS>
+		</firmware>
+	</compatibility>
+	<dependencies>
+		<package>mobilesubstrate</package>
+		<package>preferenceloader</package>
+	</dependencies>
+	<shortDescription>Find app icons on the Home Scrfeen from Spotlight</shortDescription>
+	<descriptionlist>
+		<description>Disclaimer: This is a "vibe coded" tweak. I am personally not a fan of using AI to program for you but my knowledge on tweak development is limited (I mainly program in Java) and I don't have time to learn while I'm in college. I am STRONGLY against charging money for AI-generated tweaks/projects which is why this tweak will always be free and open source.</description>
+		<description>Tested on an iPhone 15 Pro Max on iOS 17.0</description>
+		<description>Not yet working on iOS 26. Support may be added later. iOS 18 is untested.</description>
+	</descriptionlist>
+	<screenshots>
+		<screenshot>
+			<description></description>
+			<image>spotlight.jpg</image>
+		</screenshot>
+		<screenshot>
+			<description></description>
+			<image>multilocation.png</image>
+		</screenshot>
+		<screenshot>
+			<description></description>
+			<image>settings.png</image>
+		</screenshot>		
+	</screenshots>
+	<changelog>
+		<change>Inital release</change>
+	</changelog>
+</package>
